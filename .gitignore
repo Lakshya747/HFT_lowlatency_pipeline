@@ -1,0 +1,35 @@
+# Compilation and build artifacts
+build/
+bin/
+out/
+x64/
+ARM64/
+*.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+
+# IDE and Editor files
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln
+*.vcxproj
+*.filters
+*.cmake
+CMakeCache.txt
+CMakeFiles/
+Makefile
+CMakeSettings.json
+CMakeUserPresets.json
+
+# Local telemetry or logs
+*.log
+*.csv
